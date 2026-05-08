@@ -6,7 +6,7 @@ concept_reagent_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_definition:
@@ -23,7 +23,7 @@ concept_technological_operation_mode
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_process;
 => nrel_definition:
@@ -40,7 +40,7 @@ concept_treatment_stage
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_treatment;
 -> rrel_example:
@@ -61,7 +61,7 @@ concept_reagent_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -78,7 +78,7 @@ concept_reagent_dose
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -95,7 +95,7 @@ concept_coagulation_treatment_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_inclusion:
@@ -115,7 +115,7 @@ concept_reagent_treatment
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_process;
 => nrel_definition:
@@ -132,7 +132,7 @@ concept_energy_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -149,7 +149,7 @@ concept_electrode_material_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -166,7 +166,7 @@ concept_electrode_reagent_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -183,7 +183,7 @@ concept_coagulant_dose
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -200,7 +200,7 @@ concept_electrocoagulator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_coagulation_treatment_facility;
 => nrel_definition:
@@ -217,7 +217,7 @@ concept_loading_electrode_material_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_electrode_material_consumption;
 => nrel_definition:
@@ -234,7 +234,7 @@ concept_galvanocoagulator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_coagulation_treatment_facility;
 => nrel_definition:
@@ -251,7 +251,7 @@ concept_wastewater_neutralization_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_inclusion:
@@ -275,7 +275,7 @@ concept_ph
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -292,7 +292,7 @@ concept_raw_wastewater
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_wastewater;
 => nrel_definition:
@@ -309,7 +309,7 @@ concept_treated_wastewater
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_wastewater;
 => nrel_definition:
@@ -326,7 +326,7 @@ concept_neutralizing_filter_media_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -343,7 +343,7 @@ concept_filter_neutralizer
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_wastewater_neutralization_facility;
 => nrel_definition:
@@ -360,7 +360,7 @@ concept_flotation_treatment_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_inclusion:
@@ -380,7 +380,7 @@ concept_air_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -397,7 +397,7 @@ concept_electroflotator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_flotation_treatment_facility;
 => nrel_definition:
@@ -414,7 +414,7 @@ concept_flotation_sludge_volume
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -431,7 +431,7 @@ concept_sludge_volume
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -448,7 +448,7 @@ concept_flotation_sludge_moisture
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -465,7 +465,7 @@ concept_sludge_moisture
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -482,7 +482,7 @@ concept_flotation_sludge_chemical_composition
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -500,7 +500,7 @@ concept_sludge_chemical_composition
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_indicator;
 => nrel_definition:
@@ -517,7 +517,7 @@ concept_suspended_solids_content_in_raw_water
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -534,7 +534,7 @@ concept_suspended_solids_content_in_clarified_water
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -551,7 +551,7 @@ concept_wastewater_retention_time_in_flotator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -568,7 +568,7 @@ concept_pressure_in_saturator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -585,7 +585,7 @@ concept_saturator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_flotation_treatment_facility;
 => nrel_definition:
@@ -602,7 +602,7 @@ concept_flotator
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_flotation_treatment_facility;
 -> rrel_example:
@@ -622,7 +622,7 @@ concept_working_fluid_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -639,7 +639,7 @@ concept_sorption_treatment_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_definition:
@@ -656,7 +656,7 @@ concept_filtration_rate
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -673,7 +673,7 @@ concept_head_loss
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -690,7 +690,7 @@ concept_backwash_water_volume
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -707,7 +707,7 @@ concept_sorbent_loading_consumption
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -724,7 +724,7 @@ concept_sorbent
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_material;
 -> rrel_example:
@@ -745,7 +745,7 @@ concept_phosphorus_chemical_precipitation_facility
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_physical_and_chemical_treatment_facility;
 => nrel_definition:
@@ -762,7 +762,7 @@ concept_chemical_precipitation_sludge_volume
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_sludge_volume;
    concept_indicator;
@@ -780,7 +780,7 @@ concept_reagent_content_in_raw_wastewater
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -797,7 +797,7 @@ concept_reagent_content_in_treated_wastewater
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_indicator;
 => nrel_definition:
@@ -814,7 +814,7 @@ concept_treatment_facility_operation
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_process;
 -> rrel_example:
@@ -835,7 +835,7 @@ concept_observation_scheme
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 => nrel_definition:
    [Схема наблюдения — это установленная последовательность и структура проведения наблюдений, определяющая контролируемые показатели, точки контроля, периодичность и методы наблюдения.]
    (*

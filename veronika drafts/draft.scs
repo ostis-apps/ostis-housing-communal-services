@@ -27,7 +27,7 @@ concept_technological_process
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 => nrel_inclusion:
     concept_chemical_process;
     concept_physical_process;
@@ -44,7 +44,7 @@ concept_technological_process
     concept_evaporation;
     concept_ion_exchange;
 => nrel_definition:
-   [Технологический роцесс - это ...]
+   [Технологический процесс - это ...]
    (*
        <- lang_ru;;
    *);;
@@ -57,7 +57,7 @@ concept_treatment
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_treatment_facility;
 -> rrel_example:
@@ -78,7 +78,7 @@ concept_wastewater
    *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_liquid_waste;
 => nrel_inclusion:
@@ -337,7 +337,7 @@ concept_solid_state_of_matter
    [твёрдый вид] (* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_state_of_matter;
 => nrel_definition:
@@ -353,7 +353,7 @@ concept_gas_state_of_matter
    [газообразный вид] (* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_treatment_facilities;
+   subject_domain_of_physicochemical_wastewater_treatment_facilities;
 <= nrel_inclusion:
    concept_state_of_matter;
 => nrel_definition:
