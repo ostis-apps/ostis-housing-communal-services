@@ -1,0 +1,28 @@
+subject_domain_of_disinfection_facilities
+
+=> nrel_main_idtf:
+    [Предметная область сооружений обеззараживания](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_disinfection_facility;
+	
+-> rrel_not_maximum_studied_object_class:
+	concept_ozonation_facility;
+	concept_uv_disinfection_facility;
+	concept_chlorination_facility;
+	concept_indicator_microbiological_parameters;
+	concept_total_coliform_bacteria;
+	concept_coliphages;
+	concept_ozone;
+	concept_ozone_dose;
+	concept_contact_time_ozone;
+	concept_residual_ozone;
+	concept_UV_wavelength;
+	concept_UV_dose;
+	concept_UV_emitter;
+	concept_chlorine_containing_reagent;
+	concept_residual_chlorine;
+	concept_chlorine_absorption;
+	concept_contact_tank;;

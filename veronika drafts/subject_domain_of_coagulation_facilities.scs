@@ -1,0 +1,19 @@
+subject_domain_of_coagulation_facilities
+=> nrel_main_idtf:
+    [Предметная область сооружений коагуляции](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_coagulation_treatment_facility;
+
+-> rrel_not_maximum_studied_object_class:
+	concept_electrocoagulator;
+	concept_galvanocoagulator;
+	concept_coagulant;
+	concept_flocculant;
+	concept_coagulant_dose;
+	concept_coagulant_consumption;
+	concept_electrode_material_consumption;
+	concept_electricity_consumption_for_coagulation;
+	concept_coagulation_mixer;;

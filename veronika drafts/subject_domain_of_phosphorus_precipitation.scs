@@ -1,0 +1,15 @@
+subject_domain_of_phosphorus_precipitation
+
+=> nrel_main_idtf:
+    [Предметная область сооружений для химического осаждения соединений фосфора](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_phosphorus_precipitation_facility;
+
+-> rrel_not_maximum_studied_object_class:
+	concept_phosphorus_compounds;
+	concept_phosphorus_precipitation_sludge;
+	concept_coagulant_dose_for_phosphorus;
+	concept_additional_coagulant_consumption;;

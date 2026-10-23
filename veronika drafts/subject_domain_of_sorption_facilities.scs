@@ -1,0 +1,18 @@
+subject_domain_of_sorption_facilities
+
+=> nrel_main_idtf:
+    [Предметная область сооружений сорбционной очистки](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_sorption_facility;
+	
+-> rrel_not_maximum_studied_object_class:
+	concept_adsorber;
+	concept_sorbent;
+	concept_sorbent_regeneration;
+	concept_adsorber_washing;
+	concept_washing_intensity;
+	concept_washing_duration;
+	concept_filtrate;;
