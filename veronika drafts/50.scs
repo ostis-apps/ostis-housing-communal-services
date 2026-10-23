@@ -1,47 +1,47 @@
 concept_ensuring_efficiency_of_preliminary_treatment
 => nrel_main_idtf:
-   [обеспечение эффективности предварительной очистки]
+   [обеспечение эффективности предварительной очистки](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_physicochemical_treatment_facilities;;
+   subject_domain_of_physicochemical_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_process;;
 
 concept_additional_loading
 => nrel_main_idtf:
-   [дозагрузка]
+   [дозагрузка](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
-   subject_domain_of_physicochemical_treatment_facilities;;
+   subject_domain_of_physicochemical_treatment_facilities;
 <= nrel_inclusion:
    concept_technological_process;;
 
 concept_sorption_activity
 => nrel_main_idtf:
-   [сорбционная активность^]
+   [сорбционная активность^](* <- lang_ru;; *);
 <- sc_node_superclass;
 <- rrel_explored_concept:
-   subject_domain_of_sorption_facilities;;
+   subject_domain_of_sorption_facilities;
 <= nrel_inclusion:
    concept_indicator;;
 
 concept_exhausted
 => nrel_main_idtf:
-   [истощено]
+   [истощено](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_physicochemical_treatment_facilities;;
 
 concept_replacement
 => nrel_main_idtf:
-   [замена]
+   [замена](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_physicochemical_treatment_facilities;;
 
 rrel_replaceable
 => nrel_main_idtf:
-   [заменяемое']
+   [заменяемое'](* <- lang_ru;; *);
 <- sc_node_role_relation;
 <- rrel_explored_relation:
    subject_domain_of_physicochemical_treatment_facilities;
@@ -52,7 +52,7 @@ rrel_replaceable
 
 rrel_replacing
 => nrel_main_idtf:
-   [заменяющее']
+   [заменяющее'](* <- lang_ru;; *);
 <- sc_node_role_relation;
 <- rrel_explored_relation:
    subject_domain_of_physicochemical_treatment_facilities;
@@ -63,7 +63,7 @@ rrel_replacing
 
 concept_regenerated_sorbent
 => nrel_main_idtf:
-   [отрегенированный сорбент]
+   [отрегенированный сорбент](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_sorption_facilities;
@@ -72,7 +72,7 @@ concept_regenerated_sorbent
 
 concept_new_sorbent
 => nrel_main_idtf:
-   [новый сорбент]
+   [новый сорбент](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_sorption_facilities;
@@ -81,14 +81,14 @@ concept_new_sorbent
 
 concept_sorbent_regeneration_documentation
 => nrel_main_idtf:
-   [документация о регенерации сорбента]
+   [документация о регенерации сорбента](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_sorption_facilities;;
    
 concept_sorbent_regeneration
 => nrel_main_idtf:
-   [регенерация сорбента]
+   [регенерация сорбента](* <- lang_ru;; *);
 <- sc_node_class;
 <- rrel_explored_concept:
    subject_domain_of_sorption_facilities;

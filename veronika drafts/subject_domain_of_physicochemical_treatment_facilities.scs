@@ -1,0 +1,39 @@
+subject_domain_of_physicochemical_treatment_facilities
+=> nrel_main_idtf:
+    [Предметная область сооружений физико-химической очистки сточных вод] (* <- lang_ru;; *);
+    <- subject_domain;
+    <- sc_node_structure;
+  
+    => nrel_private_subject_domain:
+        subject_domain_of_reagent_household;
+        subject_domain_of_coagulation_facilities;
+        subject_domain_of_neutralization_facilities;
+        subject_domain_of_flotation_facilities;
+        subject_domain_of_sorption_facilities;
+        subject_domain_of_phosphorus_precipitation;
+        subject_domain_of_disinfection_facilities;
+  
+-> rrel_maximum_studied_object_class:
+    concept_physicochemical_treatment_facility
+    (*
+        <- sc_node_class;;
+        => nrel_main_idtf:[сооружение физико-химической очистки сточных вод] (* <- lang_ru;; *);;
+    *);
+
+-> rrel_not_maximum_studied_object_class:
+    concept_reagent_household;
+    concept_coagulation_facility;
+    concept_neutralization_facility;
+    concept_flotation_facility;
+    concept_sorption_facility;
+    concept_phosphorus_precipitation_facility;
+    concept_disinfection_facility;
+    concept_electrocoagulator;
+    concept_galvanocoagulator;
+    concept_neutralization_filter;
+    concept_flotator;
+    concept_electroflotator;
+    concept_adsorber;
+    concept_ozonation_facility;
+    concept_uv_disinfection_facility;
+    concept_chlorination_facility;;

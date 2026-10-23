@@ -1,0 +1,19 @@
+subject_domain_of_neutralization_facilities
+
+=> nrel_main_idtf:
+    [Предметная область сооружений нейтрализации](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_neutralization_facility;
+
+-> rrel_not_maximum_studied_object_class:
+	concept_neutralization_by_mixing;
+	concept_neutralization_by_reagents;
+	concept_neutralization_by_filtration;
+	concept_neutralization_filter;
+	concept_neutralizing_reagent;
+	concept_neutralizing_reagent_dose;
+	concept_ph;
+	concept_neutralizing_media;;

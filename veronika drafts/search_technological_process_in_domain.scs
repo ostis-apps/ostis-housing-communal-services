@@ -1,0 +1,23 @@
+@search_process_in_domain = {
+    rrel_init_template: {
+        rrel_template: [*
+            @input_param1 = (.._domain <-_ subject_domain);;
+            rrel_not_maximum_studied_object_class _-> (.._domain _-> .._process);;
+            @output_param1 = (nrel_inclusion _-> (.._process <=_ concept_technological_process));;
+        *];
+        rrel_template_input_params: {
+            @input_param1
+        };
+        rrel_template_output_params: {
+            @output_param1
+        }
+    } (* <- nrel_search_set_template;; *)
+};;
+
+@search_process_in_domain
+<- nrel_fixed_search_strategy_template;
+=> nrel_main_idtf:
+    [Шаблон поиска технологических процессов в заданной предметной области]
+    (*
+        <- lang_ru;;
+    *);;

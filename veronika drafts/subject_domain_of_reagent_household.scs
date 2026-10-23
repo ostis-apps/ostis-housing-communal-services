@@ -1,0 +1,21 @@
+subject_domain_of_reagent_household
+
+=> nrel_main_idtf:
+    [Предметная область реагентного хозяйства](* <- lang_ru;; *);
+	<- subject_domain;
+	<- sc_node_structure;
+	
+-> rrel_maximum_studied_object_class:
+	concept_reagent_household;
+
+-> rrel_not_maximum_studied_object_class:
+	concept_reagent_solution;
+	concept_reagent_dosing_device;
+	concept_reagent_preparation_device;
+	concept_reagent_storage_tank;
+	concept_reagent_consumption_tank;
+	concept_dosing_pump;
+	concept_reagent_pipeline;
+	concept_reagent_consumption;
+	concept_reagent_dose;
+	concept_reagent;;
